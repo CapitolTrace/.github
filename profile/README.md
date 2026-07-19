@@ -12,14 +12,14 @@
 <p align="center">
   <a href="https://capitoltrace.com"><img src="https://img.shields.io/badge/🌐_Live_Platform-capitoltrace.com-blue?style=for-the-badge" alt="Live Platform" /></a>
   <a href="https://capitoltrace.com/api"><img src="https://img.shields.io/badge/⚡_Public_API-9_Endpoints-brightgreen?style=for-the-badge" alt="Public API" /></a>
-  <a href="https://capitoltrace.com/developers"><img src="https://img.shields.io/badge/📖_Dev_Docs-Open-blueviolet?style=for-the-badge" alt="Developer Docs" /></a>
+  <a href="https://status.capitoltrace.com"><img src="https://img.shields.io/badge/📊_Status-live-14b8a6?style=for-the-badge" alt="Status" /></a>
 </p>
 
 ---
 
 ### 🔍 What we build
 
-Capitol Trace aggregates **25+ public government data sources** into connected, searchable intelligence that any citizen, journalist, or researcher can use — **completely free**. We track the current congressional roster — how they vote, who funds them, what they trade, who lobbies them — and surface patterns that no single database reveals.
+Capitol Trace aggregates **27+ public government data sources** into connected, searchable intelligence that any citizen, journalist, or researcher can use — **completely free**. We track the current congressional roster — how they vote, who funds them, what they trade, who lobbies them — and surface patterns that no single database reveals.
 
 > *We don't tell you who to vote for. We show you the record. You decide what it means.*
 
@@ -28,14 +28,14 @@ Capitol Trace aggregates **25+ public government data sources** into connected, 
 ### 📊 By the numbers
 
 <table>
-<tr><td>📡</td><td><strong>25+ data sources</strong></td><td>Congress.gov, FEC, Senate LDA, CISA, ACLED, CelesTrak, GDELT, and more</td></tr>
+<tr><td>📡</td><td><strong>27+ data sources</strong></td><td>Congress.gov, FEC, Senate LDA, CISA, ACLED, GDELT, Census, BLS, and more</td></tr>
 <tr><td>👥</td><td><strong>538 member profiles</strong></td><td>Every sitting member of Congress with 17 data sections per dossier</td></tr>
 <tr><td>📈</td><td><strong>96,000+ stock trades</strong></td><td>Congressional trading monitor with STOCK Act compliance scoring</td></tr>
 <tr><td>🌍</td><td><strong>187 countries monitored</strong></td><td>Real-time NatSec dashboard with 7 intelligence feeds</td></tr>
-<tr><td>⚡</td><td><strong>9 live API endpoints</strong></td><td>Normalized data for developers, newsrooms, and researchers</td></tr>
+<tr><td>⚙️</td><td><strong>60+ edge functions</strong></td><td>Serverless data pipelines feeding a 9-endpoint public API</td></tr>
 <tr><td>🤖</td><td><strong>12 MCP tools</strong></td><td>AI-native access for Claude, GPT, and Gemini</td></tr>
-<tr><td>🧪</td><td><strong>1,835+ tests</strong></td><td>Unit + E2E + 31 Checkly health checks running every 15 minutes</td></tr>
-<tr><td>🏆</td><td><strong>25 achievement badges</strong></td><td>Gamified civic engagement across 4 difficulty tiers</td></tr>
+<tr><td>🧪</td><td><strong>1,900+ tests</strong></td><td>Unit + E2E + 31 Checkly health checks running every 15 minutes</td></tr>
+<tr><td>🖥️</td><td><strong>95+ pages</strong></td><td>538 dossiers, Money Map, NatSec, Signal Intelligence, and developer tools</td></tr>
 </table>
 
 ---
@@ -44,11 +44,18 @@ Capitol Trace aggregates **25+ public government data sources** into connected, 
 
 | | Repo | Description |
 |:--|:-----|:------------|
-| 🏛️ | **[capitoltrace](https://github.com/CapitolTrace/capitoltrace)** | Monorepo — React frontend, Supabase backend, 15 edge functions, 80+ pages |
-| 🖥️ | **[capitoltrace-ui](https://github.com/CapitolTrace/capitoltrace-ui)** | Open-source React frontend — 199 components, 80+ pages of civic intelligence |
-| 📦 | **[congress-api](https://github.com/CapitolTrace/congress-api)** | TypeScript client for the Congress.gov API — typed, auto-paginated, zero deps |
-| 🔍 | **[govwatch](https://github.com/CapitolTrace/govwatch)** | Open-source health monitor for 20+ government APIs — CLI + library |
-| 🤖 | *MCP Server* | Coming soon — `@capitoltrace/mcp-server` on npm, 12 tools for AI assistants |
+| 🏛️ | **[capitoltrace](https://github.com/CapitolTrace/capitoltrace)** | The platform — React frontend, Supabase backend, 60+ edge functions, 95+ pages *(private)* |
+| 🖥️ | **[capitoltrace-ui](https://github.com/CapitolTrace/capitoltrace-ui)** | Open UI & design reference — curated React components and the design language behind the platform |
+| 📦 | **[congress-api](https://github.com/CapitolTrace/congress-api)** | TypeScript client for the Congress.gov API — typed, auto-paginated, zero deps · `@capitoltrace/congress-api` |
+| 🔍 | **[govwatch](https://github.com/CapitolTrace/govwatch)** | Health monitor for 17 government APIs — CLI + library · `@capitoltrace/govwatch` |
+| 🛠️ | **[govwatch-action](https://github.com/CapitolTrace/govwatch-action)** | govwatch as a GitHub Action — fail CI fast when an upstream API is down |
+| 📊 | **[govwatch-status](https://github.com/CapitolTrace/govwatch-status)** | [status.capitoltrace.com](https://status.capitoltrace.com) — live public status page for 17 government APIs |
+
+---
+
+### 🗳️ Civic data network
+
+Capitol Trace also powers **[VoterReady](https://voterready.com)** — a nonpartisan tracker for 2026 midterm battlegrounds, outside spending, and election dates, built on the same civic data backbone.
 
 ---
 
@@ -75,7 +82,7 @@ Capitol Trace aggregates **25+ public government data sources** into connected, 
 
 Capitol Trace is developed by **JSW Legacy Ventures LLC** (Saint Clair, Michigan).
 
-📬 **support@capitoltrace.com** · 🌐 **[capitoltrace.com](https://capitoltrace.com)**
+📬 **support@capitoltrace.com** · 🌐 **[capitoltrace.com](https://capitoltrace.com)** · 📊 **[status.capitoltrace.com](https://status.capitoltrace.com)**
 
 <p align="center">
   <br/>
