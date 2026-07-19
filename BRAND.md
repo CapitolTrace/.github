@@ -53,7 +53,7 @@ _Last verified: 2026-07-19._
 | Congressional stock trades | **96,000+** | 96K rows | `stock_trades` table |
 | Edge functions (deployed) | **60+** | **68 ACTIVE** | Supabase `nktpwtdoeiqxkczdkfsb` |
 | Pages / routes | **95+ pages** | 112 routes in `src/App.jsx` | `src/App.jsx` |
-| Public API endpoints | **9** | 9 | `api-gateway` |
+| Public API endpoints | **12** | 12 live (+15 planned) | `api-gateway` |
 | MCP tools | **12** | 12 | mcp-server |
 | Automated tests | **1,900+** | ~1,940 unit + 128 E2E (Apr) | CI *(wire to live count)* |
 | Checkly health checks | **31** | 31, every 15 min | Checkly |
@@ -66,6 +66,23 @@ _Last verified: 2026-07-19._
 - Tests: last explicit figures were 1,940 unit + 128 E2E (April). "1,900+" is the safe public
   number until CI stamping lands (see Automation).
 - govwatch monitors **17** APIs — **not** "14+" (govwatch-action) or "20+" (old org profile).
+
+---
+
+## API pricing (verified 2026-07-19 · capitoltrace.com/api)
+
+| Tier | Price | Limit |
+|---|---|---|
+| Free | $0/mo | 100 req/day |
+| Starter | $9/mo | 1,000 req/day |
+| Researcher | $29/mo | 5,000 req/day + CSV exports |
+| Widget | $49/mo | 10,000 req/day |
+| Pro | $79/mo | 25,000 req/day + webhooks |
+| Newsroom | $299/mo | 100,000 req/day + SLA |
+
+The live site is the source of truth for tier names and limits. An older
+Starter / Pro / Widget / Researcher / **Enterprise** scheme (different limits at
+each price) lingered in the Notion docs — corrected 2026-07-19. Don't reintroduce it.
 
 ---
 
