@@ -29,13 +29,13 @@ Capitol Trace aggregates **27+ public government data sources** into connected, 
 
 <table>
 <tr><td>📡</td><td><strong>27+ data sources</strong></td><td>Congress.gov, FEC, Senate LDA, CISA, ACLED, GDELT, Census, BLS, and more</td></tr>
-<tr><td>👥</td><td><strong>538 member profiles</strong></td><td>Every sitting member of Congress with 17 data sections per dossier</td></tr>
-<tr><td>📈</td><td><strong>96,000+ stock trades</strong></td><td>Congressional trading monitor with STOCK Act compliance scoring</td></tr>
+<tr><td>👥</td><td><strong>541 member profiles</strong></td><td>Every member of Congress — voting and delegate — with 17 data sections per dossier</td></tr>
+<tr><td>📈</td><td><strong>100,000+ stock trades</strong></td><td>Congressional trading monitor with STOCK Act compliance scoring</td></tr>
 <tr><td>🌍</td><td><strong>187 countries monitored</strong></td><td>Real-time NatSec dashboard with 7 intelligence feeds</td></tr>
 <tr><td>⚙️</td><td><strong>60+ edge functions</strong></td><td>Serverless data pipelines feeding a 12-endpoint public API</td></tr>
 <tr><td>🤖</td><td><strong>12 MCP tools</strong></td><td>AI-native access for Claude, GPT, and Gemini</td></tr>
 <tr><td>🧪</td><td><strong>1,900+ tests</strong></td><td>Unit + E2E + 31 Checkly health checks running every 15 minutes</td></tr>
-<tr><td>🖥️</td><td><strong>95+ pages</strong></td><td>538 dossiers, Money Map, NatSec, Signal Intelligence, and developer tools</td></tr>
+<tr><td>🖥️</td><td><strong>95+ pages</strong></td><td>541 dossiers, Money Map, NatSec, Signal Intelligence, and developer tools</td></tr>
 </table>
 
 ---

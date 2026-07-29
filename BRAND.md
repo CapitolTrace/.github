@@ -48,9 +48,9 @@ _Last verified: 2026-07-19._
 | Fact | Public copy | Exact / as-of | Source of truth |
 |---|---|---|---|
 | Public data sources | **27+** | 27+ | `docs/DATA_SOURCES.md` *(to build — enumerate & confirm)* |
-| Member profiles | **538** | 538 (full roster) | Congress roster |
+| Member profiles | **541** | 541 full roster · 537 sitting as of 2026-07-29 | `members_cache` table |
 | Data sections per dossier | **17** | 17 | dossier spec |
-| Congressional stock trades | **96,000+** | 96K rows | `stock_trades` table |
+| Congressional stock trades | **100,000+** | 103,474 rows as of 2026-07-29 | `stock_trades` table |
 | Edge functions (deployed) | **60+** | **68 ACTIVE** | Supabase `nktpwtdoeiqxkczdkfsb` |
 | Pages / routes | **95+ pages** | 112 routes in `src/App.jsx` | `src/App.jsx` |
 | Public API endpoints | **12** | 12 live (+15 planned) | `api-gateway` |
@@ -61,6 +61,13 @@ _Last verified: 2026-07-19._
 | govwatch APIs monitored | **17** | 17 | `govwatch` service registry |
 
 **Footnotes**
+- Member profiles: **541** = 435 voting House + 6 non-voting delegates + 100 senators. The old
+  "538" was the electoral-college number — it never matched any roster. Use **535** only for
+  voting-members-of-Congress contexts. Sitting count dips with vacancies (537 on 2026-07-29:
+  4 vacant House seats). `members_cache` prunes departures as of capitoltrace#1169.
+- Stock trades: verify with an **exact** count (`count=exact` / `SELECT count(*)`). Studio's
+  table-view estimate lags on this upsert-heavy table — a 2026-07-29 audit read 6,654 from the
+  estimate while the real count was 103,474.
 - Edge functions: 68 ACTIVE include 1 VoterReady function (`vr-sync-fec`) sharing the project;
   ~67 are Capitol Trace. Use "60+" in marketing to stay safe against churn.
 - Tests: last explicit figures were 1,940 unit + 128 E2E (April). "1,900+" is the safe public
