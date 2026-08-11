@@ -1,0 +1,42 @@
+{
+  "_source": "Machine-readable companion to BRAND.md. Rule: change BRAND.md first, mirror it here, then run `node check-facts.mjs` — it verifies public surfaces against these values.",
+  "verified": "2026-07-19",
+  "identity": {
+    "name": "Capitol Trace",
+    "orgHandle": "CapitolTrace",
+    "oneLiner": "Civic intelligence infrastructure for a transparent democracy.",
+    "tagline": "Every vote. Every dollar. Every trade. One platform.",
+    "ethos": "We don't tell you who to vote for. We show you the record. You decide what it means.",
+    "networkTagline": "Part of the Capitol Trace civic data network.",
+    "company": "JSW Legacy Ventures LLC",
+    "contact": "support@capitoltrace.com"
+  },
+  "numbers": {
+    "dataSources": "27+",
+    "memberProfiles": "541",
+    "stockTrades": "100,000+",
+    "natsecCountries": "187",
+    "edgeFunctions": "60+",
+    "apiEndpoints": "12",
+    "mcpTools": "12",
+    "tests": "1,900+",
+    "pages": "95+",
+    "govwatchApis": "17",
+    "checklyChecks": "31"
+  },
+  "checks": [
+    { "surface": "readme", "about": "data sources", "pattern": "([\\d,]+\\+?)\\s+(?:public\\s+government\\s+|government\\s+)?data sources", "expect": "dataSources" },
+    { "surface": "readme", "about": "member profiles", "pattern": "([\\d,]+)\\s+member profiles", "expect": "memberProfiles" },
+    { "surface": "readme", "about": "stock trades", "pattern": "([\\d,]+\\+?)\\s+stock trades", "expect": "stockTrades" },
+    { "surface": "readme", "about": "countries monitored", "pattern": "([\\d,]+)\\s+countries", "expect": "natsecCountries" },
+    { "surface": "readme", "about": "edge functions", "pattern": "([\\d,]+\\+?)\\s+edge functions", "expect": "edgeFunctions" },
+    { "surface": "readme", "about": "MCP tools", "pattern": "([\\d,]+)\\s+MCP tools", "expect": "mcpTools" },
+    { "surface": "readme", "about": "tests", "pattern": "([\\d,]+\\+?)\\s+tests", "expect": "tests" },
+    { "surface": "readme", "about": "pages", "pattern": "([\\d,]+\\+?)\\s+pages", "expect": "pages" },
+    { "surface": "readme", "about": "govwatch APIs", "pattern": "([\\d,]+)\\s+government APIs", "expect": "govwatchApis" },
+    { "surface": "org-description", "about": "data sources", "pattern": "([\\d,]+\\+?)\\s+government data sources", "expect": "dataSources" },
+    { "surface": "org-description", "about": "member profiles", "pattern": "([\\d,]+)\\s+congressional profiles", "expect": "memberProfiles" },
+    { "surface": "repo-description:capitoltrace", "about": "data sources", "pattern": "([\\d,]+\\+?)\\s+government data sources", "expect": "dataSources" },
+    { "surface": "repo-description:capitoltrace", "about": "member profiles", "pattern": "([\\d,]+)\\s+congressional profiles", "expect": "memberProfiles" }
+  ]
+}
