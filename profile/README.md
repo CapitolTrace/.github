@@ -11,8 +11,10 @@
 
 <p align="center">
   <a href="https://capitoltrace.com"><img src="https://img.shields.io/badge/🌐_Live_Platform-capitoltrace.com-blue?style=for-the-badge" alt="Live Platform" /></a>
+  <a href="https://voterready.com"><img src="https://img.shields.io/badge/🗳️_VoterReady-2026_Midterms-e11d48?style=for-the-badge" alt="VoterReady" /></a>
   <a href="https://capitoltrace.com/api"><img src="https://img.shields.io/badge/⚡_Public_API-12_Endpoints-brightgreen?style=for-the-badge" alt="Public API" /></a>
   <a href="https://status.capitoltrace.com"><img src="https://img.shields.io/badge/📊_Status-live-14b8a6?style=for-the-badge" alt="Status" /></a>
+  <a href="https://x.com/CapitolTrace"><img src="https://img.shields.io/badge/𝕏-@CapitolTrace-111827?style=for-the-badge" alt="Follow on X" /></a>
 </p>
 
 ---
@@ -22,6 +24,15 @@
 Capitol Trace aggregates **27+ public government data sources** into connected, searchable intelligence that any citizen, journalist, or researcher can use — **completely free**. We track the current congressional roster — how they vote, who funds them, what they trade, who lobbies them — and surface patterns that no single database reveals.
 
 > *We don't tell you who to vote for. We show you the record. You decide what it means.*
+
+---
+
+### 🗳️ One dataset, two jobs
+
+**Capitol Trace is the record** — accountability intelligence on everyone already in power.
+**[VoterReady](https://voterready.com) is the moment** — the live sprint to November 3rd: 2026 midterm battlegrounds, outside spending, and key election dates, broadcasting **24/7 on [YouTube](https://youtube.com/@VoterReady)** in on-air mode.
+
+Same civic data backbone, two front doors. *Part of the Capitol Trace civic data network.*
 
 ---
 
@@ -40,22 +51,32 @@ Capitol Trace aggregates **27+ public government data sources** into connected, 
 
 ---
 
+### 🤖 For developers & AI assistants
+
+One normalized civic dataset, three doors in:
+
+- **REST API** — 12 live endpoints (members, votes, donors, trades, ideology, lobbying, bills, signals, and more). Free tier: 100 requests/day, key in seconds at [capitoltrace.com/api](https://capitoltrace.com/api).
+- **MCP Server** — [`@capitoltrace/mcp-server`](https://www.npmjs.com/package/@capitoltrace/mcp-server): 12 tools that let Claude, GPT, and Gemini query the record directly.
+- **Open-source toolkit** — `npx @capitoltrace/govwatch check` tells you which of 17 government APIs are up right now; [`@capitoltrace/congress-api`](https://www.npmjs.com/package/@capitoltrace/congress-api) is a typed, zero-dependency Congress.gov client.
+
+### 📰 For newsrooms & researchers
+
+Covering the 2026 midterms? The data behind Capitol Trace — trades, money, votes, lobbying — is available free for journalists and academics, with [Researcher and Newsroom tiers](https://capitoltrace.com/api) (CSV exports, webhooks, SLA) when you need volume. Working on a story, a paper, or funding civic infrastructure: **support@capitoltrace.com**.
+
+---
+
 ### 🏗️ Repositories
 
 | | Repo | Description |
 |:--|:-----|:------------|
 | 🏛️ | **[capitoltrace](https://github.com/CapitolTrace/capitoltrace)** | The platform — React frontend, Supabase backend, 60+ edge functions, 95+ pages *(private)* |
+| 🗳️ | **voterready** | Sister product — 2026 midterm tracker, live at [voterready.com](https://voterready.com) *(private)* |
 | 🖥️ | **[capitoltrace-ui](https://github.com/CapitolTrace/capitoltrace-ui)** | Open UI & design reference — curated React components and the design language behind the platform |
 | 📦 | **[congress-api](https://github.com/CapitolTrace/congress-api)** | TypeScript client for the Congress.gov API — typed, auto-paginated, zero deps · `@capitoltrace/congress-api` |
 | 🔍 | **[govwatch](https://github.com/CapitolTrace/govwatch)** | Health monitor for 17 government APIs — CLI + library · `@capitoltrace/govwatch` |
 | 🛠️ | **[govwatch-action](https://github.com/CapitolTrace/govwatch-action)** | govwatch as a GitHub Action — fail CI fast when an upstream API is down |
 | 📊 | **[govwatch-status](https://github.com/CapitolTrace/govwatch-status)** | [status.capitoltrace.com](https://status.capitoltrace.com) — live public status page for 17 government APIs |
-
----
-
-### 🗳️ Civic data network
-
-Capitol Trace also powers **[VoterReady](https://voterready.com)** — a nonpartisan tracker for 2026 midterm battlegrounds, outside spending, and election dates, built on the same civic data backbone.
+| 🧪 | **capitoltrace-labs** | Natural-language query over civic data — auth-gated research beta *(private)* |
 
 ---
 
@@ -83,6 +104,8 @@ Capitol Trace also powers **[VoterReady](https://voterready.com)** — a nonpart
 Capitol Trace is developed by **JSW Legacy Ventures LLC** (Saint Clair, Michigan).
 
 📬 **support@capitoltrace.com** · 🌐 **[capitoltrace.com](https://capitoltrace.com)** · 📊 **[status.capitoltrace.com](https://status.capitoltrace.com)**
+
+<sub>Names and numbers on this page are governed by [BRAND.md](https://github.com/CapitolTrace/.github/blob/main/BRAND.md) + [facts.json](https://github.com/CapitolTrace/.github/blob/main/facts.json), and checked by [check-facts.mjs](https://github.com/CapitolTrace/.github/blob/main/check-facts.mjs).</sub>
 
 <p align="center">
   <br/>
